@@ -4,8 +4,8 @@ import random
 import re
 from datetime import datetime, timedelta
 
-TOKEN = "ENTER YOUR TOKEN HERE"
-PREFIX = "."
+TOKEN = "ENTER YOUR TOKEN HERE" # Enter your discord token here
+PREFIX = "." # Enter your desired prefix here
 
 class MyClient(discord.Client):
     def __init__(self, *args, **kwargs):
@@ -13,7 +13,6 @@ class MyClient(discord.Client):
         self.reaction_targets = {}  # {user_id: emoji}
         self.snipes = {}  # {channel_id: [ (author, content, time) ]}
         self.tracked_channels = set()  # tracked channel IDs
-        self.nitro_sniper_enabled = False  # Nitro sniper toggle
 
     async def on_ready(self):
         print(f"V Services is online as {self.user}")
@@ -282,7 +281,7 @@ V Services - Selfbot Commands
 .snipe [1-10]  - Retrieve last deleted messages
 ```"""
             await message.channel.send(help_msg)
-            await message.channel.send("https://tenor.com/view/anime-tokyo-ghoul-urie-eyes-gif-12240899")
+            await message.channel.send("https://tenor.com/view/anime-tokyo-ghoul-urie-eyes-gif-12240899") # You can change this however you'd like
 
     async def _spam_messages(self, channel, count, word):
         for _ in range(count):
