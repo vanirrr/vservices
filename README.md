@@ -19,3 +19,6 @@ Made with python, using an old version of discord-self.py
 - .unreact @u    - Stop auto-reacting to user
 - .track <cid>   - Toggle snipe tracking for a channel
 - .snipe [1-10]  - Retrieve last deleted messages
+- ## Usage :
+  1. ```pip install discord.py-self```
+  2. ```python finished.py```
